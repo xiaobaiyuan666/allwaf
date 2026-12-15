@@ -6,7 +6,7 @@
 
 Speed up and protect your websites on servers you control.
 
-[Project site (中文)](https://xiaobaiyuan666.github.io/allwaf/) · [Features](#features) · [Compare editions](#compare-editions) · [Releases](https://github.com/xiaobaiyuan666/allwaf/releases) · [Feedback](https://github.com/xiaobaiyuan666/allwaf/issues) · [简体中文](./README.md)
+[Official website (中文)](https://allwaf.com/) · [Features](#features) · [Compare editions](#compare-editions) · [Releases](https://github.com/xiaobaiyuan666/allwaf/releases) · [Feedback](https://github.com/xiaobaiyuan666/allwaf/issues) · [简体中文](./README.md)
 
 </div>
 

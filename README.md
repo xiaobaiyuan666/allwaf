@@ -6,7 +6,7 @@
 
 在自己的服务器上，为自己的网站加速和防护。
 
-[产品介绍](https://xiaobaiyuan666.github.io/allwaf/) · [个人版功能](#个人版功能) · [版本对比](#版本对比) · [发布动态](https://github.com/xiaobaiyuan666/allwaf/releases) · [参与讨论](https://github.com/xiaobaiyuan666/allwaf/issues) · [English](./README.en.md)
+[ALLWAF 官网](https://allwaf.com/) · [个人版功能](#个人版功能) · [版本对比](#版本对比) · [发布动态](https://github.com/xiaobaiyuan666/allwaf/releases) · [参与讨论](https://github.com/xiaobaiyuan666/allwaf/issues) · [English](./README.en.md)
 
 </div>
 
@@ -27,7 +27,7 @@
 | 同时管理多个网站和节点 | 按线路组分配节点，配置 DNS 调度、健康检查和主备切换 |
 | 定位访问异常 | 查看请求日志、回源状态和带宽变化，接收节点异常通知 |
 
-[交互示例 · 哪些请求会到达源站？](https://xiaobaiyuan666.github.io/allwaf/#requests)　·　[了解主控和节点如何协作 →](https://allwaf.com/how)
+[了解主控和节点如何协作 →](https://allwaf.com/how)
 
 ## 版本对比
 
