@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 470" width="1160" height="470" role="img" aria-labelledby="title">
+<title id="title">ALLWAF · Self-hosted CDN and Web Application Firewall</title>
+<defs>
+<linearGradient id="night" x2="1" y2=".6"><stop stop-color="#061739"/><stop offset=".6" stop-color="#0a2258"/><stop offset="1" stop-color="#0b2860"/></linearGradient>
+<radialGradient id="aura"><stop stop-color="#2678ff" stop-opacity=".94"/><stop offset=".6" stop-color="#1553c9" stop-opacity=".57"/><stop offset="1" stop-color="#0a3179" stop-opacity="0"/></radialGradient>
+<linearGradient id="plate" x2="1" y2=".2"><stop stop-color="#c4e7ff"/><stop offset=".5" stop-color="#75b7ff"/><stop offset="1" stop-color="#3983ff"/></linearGradient>
+<linearGradient id="sides"><stop stop-color="#1745ba"/><stop offset=".485" stop-color="#265adb"/><stop offset=".5" stop-color="#518fff"/><stop offset=".52" stop-color="#143993"/><stop offset="1" stop-color="#0b2062"/></linearGradient>
+<linearGradient id="shield" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#82ddff"/><stop offset=".45" stop-color="#287cff"/><stop offset="1" stop-color="#1531b9"/></linearGradient>
+<linearGradient id="ice" x2=".75" y2="1"><stop stop-color="#fff"/><stop offset=".55" stop-color="#e1f5ff"/><stop offset="1" stop-color="#72c6ff"/></linearGradient>
+<pattern id="mesh" width="104" height="56" patternUnits="userSpaceOnUse"><path d="M0 0L104 56M0 56L104 0" fill="none" stroke="#6795fd" stroke-opacity=".19" stroke-width=".8"/><circle cx="52" cy="28" r="1.5" fill="#6cafff" opacity=".36"/></pattern>
+<linearGradient id="fade"><stop offset=".34" stop-color="#000"/><stop offset=".65" stop-color="#fff"/></linearGradient>
+<mask id="g"><path d="M0 0H1160V470H0Z" fill="url(#fade)"/></mask>
+<filter id="bloom" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="4"/></filter>
+<filter id="soft" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="14"/></filter>
+<path id="circuit" d="M559 156L694 229M589 305L728 230M906 229L1045 154M1030 333L913 270M591 305L532 337H454L382 376M1030 333L1104 373H1165M1045 154L1158 93M559 156L634 116V65L711 24M744 347L588 431H517L423 482M875 368L1024 448H1102L1171 485"/>
+<g id="dot"><circle r="10" fill="#388fff" filter="url(#bloom)"/><circle r="4" fill="#dbfaff"/></g>
+<g id="node">
+<path d="M-48 9L0 35L48 9L0-17Z" fill="#0d3890" stroke="#488aff"/><path d="M-34 0V10L0 29L34 10V0Z" fill="url(#sides)" stroke="#639cff"/>
+<path d="M-34 0L0 19L34 0L0-19Z" fill="url(#plate)" stroke="#d9f3ff"/>
+<path d="M-22 0L0 12L22 0L0-12Z" fill="#205ee2"/><use href="#dot"/></g>
+<path id="badge" d="M0-86Q35-58 80-57V-3Q80 64 0 97Q-80 64-80-3V-57Q-35-58 0-86Z"/>
+</defs>
+<path fill="url(#night)" d="M0 0H1160V470H0Z"/>
+<ellipse cx="820" cy="244" rx="442" ry="343" fill="url(#aura)"/>
+<path fill="url(#mesh)" mask="url(#g)" d="M0 0H1160V470H0Z"/>
+<g stroke-linecap="round" stroke-linejoin="round" fill="none">
+<use href="#circuit" stroke="#4488ff" stroke-width="7" opacity=".66" filter="url(#bloom)"/><use href="#circuit" stroke="#6aabff" stroke-width="1.5"/>
+<use href="#circuit" stroke="#d2f3ff" stroke-dasharray="22 108" stroke-width="2.5"/>
+<path d="M650 327L817 417L984 327L817 237Z" fill="#081e5b" stroke="#4b87f9" opacity=".9"/>
+<path d="M638 327L817 424L996 327" stroke="#579cff" stroke-dasharray="3 5"/>
+</g>
+<use href="#node" x="559" y="156"/><use href="#node" x="589" y="305"/><use href="#node" x="1045" y="154"/><use href="#node" x="1030" y="333"/>
+<use href="#dot" x="628" y="193"/><use href="#dot" x="662" y="266"/><use href="#dot" x="968" y="195"/><use href="#dot" x="980" y="306"/><use href="#dot" x="554" y="431"/><use href="#dot" x="1104" y="373"/><use href="#dot" x="634" y="65"/>
+<g transform="translate(817 312)">
+<path d="M-129 0H129V32Q129 39 122 43L8 104Q0 109-8 104L-122 43Q-129 39-129 32Z" fill="url(#sides)" stroke="#73acff" stroke-width="1.2"/>
+<path d="M-123-7L-8-69Q0-73 8-69L123-7Q136 0 123 7L8 69Q0 73-8 69L-123 7Q-136 0-123-7" fill="url(#plate)" stroke="#c0e1ff" stroke-width="1.6"/>
+<path d="M-114 12L-9 69Q0 74 9 69L114 12" fill="none" stroke="#d3eeff" stroke-width="2.6" filter="url(#bloom)"/>
+<path d="M0 75v26" stroke="#417cda"/>
+<g transform="matrix(1 .54 0 1 -112 26)" fill="#7ae5ff"><rect rx="2" width="22" height="4"/><rect rx="2" width="7" x="28" height="4" opacity=".8"/><rect rx="2" width="5" x="41" height="4" opacity=".55"/></g>
+<g transform="matrix(1 -.54 0 1 56 52)" fill="#091d58" stroke="#3464bf" stroke-width=".8"><rect x="0" width="3.1" height="14" rx="1.4"/><rect x="6" width="3.1" height="14" rx="1.4"/><rect x="12" width="3.1" height="14" rx="1.4"/><rect x="18" width="3.1" height="14" rx="1.4"/><rect x="24" width="3.1" height="14" rx="1.4"/><rect x="30" width="3.1" height="14" rx="1.4"/><rect x="36" width="3.1" height="14" rx="1.4"/><rect x="42" width="3.1" height="14" rx="1.4"/><rect x="48" width="3.1" height="14" rx="1.4"/><rect x="54" width="3.1" height="14" rx="1.4"/></g></g><g transform="translate(817 260)">
+<path d="M-129 0H129V32Q129 39 122 43L8 104Q0 109-8 104L-122 43Q-129 39-129 32Z" fill="url(#sides)" stroke="#73acff" stroke-width="1.2"/>
+<path d="M-123-7L-8-69Q0-73 8-69L123-7Q136 0 123 7L8 69Q0 73-8 69L-123 7Q-136 0-123-7" fill="url(#plate)" stroke="#c0e1ff" stroke-width="1.6"/>
+<path d="M-114 12L-9 69Q0 74 9 69L114 12" fill="none" stroke="#d3eeff" stroke-width="2.6" filter="url(#bloom)"/>
+<path d="M0 75v26" stroke="#417cda"/>
+<g transform="matrix(1 .54 0 1 -112 26)" fill="#7ae5ff"><rect rx="2" width="22" height="4"/><rect rx="2" width="7" x="28" height="4" opacity=".8"/><rect rx="2" width="5" x="41" height="4" opacity=".55"/></g>
+<g transform="matrix(1 -.54 0 1 56 52)" fill="#091d58" stroke="#3464bf" stroke-width=".8"><rect x="0" width="3.1" height="14" rx="1.4"/><rect x="6" width="3.1" height="14" rx="1.4"/><rect x="12" width="3.1" height="14" rx="1.4"/><rect x="18" width="3.1" height="14" rx="1.4"/><rect x="24" width="3.1" height="14" rx="1.4"/><rect x="30" width="3.1" height="14" rx="1.4"/><rect x="36" width="3.1" height="14" rx="1.4"/><rect x="42" width="3.1" height="14" rx="1.4"/><rect x="48" width="3.1" height="14" rx="1.4"/><rect x="54" width="3.1" height="14" rx="1.4"/></g></g><g transform="translate(817 208)">
+<path d="M-129 0H129V32Q129 39 122 43L8 104Q0 109-8 104L-122 43Q-129 39-129 32Z" fill="url(#sides)" stroke="#73acff" stroke-width="1.2"/>
+<path d="M-123-7L-8-69Q0-73 8-69L123-7Q136 0 123 7L8 69Q0 73-8 69L-123 7Q-136 0-123-7" fill="url(#plate)" stroke="#c0e1ff" stroke-width="1.6"/>
+<path d="M-114 12L-9 69Q0 74 9 69L114 12" fill="none" stroke="#d3eeff" stroke-width="2.6" filter="url(#bloom)"/>
+<path d="M0 75v26" stroke="#417cda"/>
+<g transform="matrix(1 .54 0 1 -112 26)" fill="#7ae5ff"><rect rx="2" width="22" height="4"/><rect rx="2" width="7" x="28" height="4" opacity=".8"/><rect rx="2" width="5" x="41" height="4" opacity=".55"/></g>
+<g transform="matrix(1 -.54 0 1 56 52)" fill="#091d58" stroke="#3464bf" stroke-width=".8"><rect x="0" width="3.1" height="14" rx="1.4"/><rect x="6" width="3.1" height="14" rx="1.4"/><rect x="12" width="3.1" height="14" rx="1.4"/><rect x="18" width="3.1" height="14" rx="1.4"/><rect x="24" width="3.1" height="14" rx="1.4"/><rect x="30" width="3.1" height="14" rx="1.4"/><rect x="36" width="3.1" height="14" rx="1.4"/><rect x="42" width="3.1" height="14" rx="1.4"/><rect x="48" width="3.1" height="14" rx="1.4"/><rect x="54" width="3.1" height="14" rx="1.4"/></g></g>
+<ellipse cx="817" cy="222" rx="82" ry="19" fill="#1040b7" opacity=".65" filter="url(#soft)"/>
+<g transform="translate(817 132) skewY(-8) scale(.9 .98)">
+<use href="#badge" fill="#4288ff" stroke="#5bbaff" stroke-width="12" filter="url(#soft)"/>
+<use href="#badge" x="-12" y="-4" fill="url(#plate)" stroke="#d5f5ff" stroke-width="2"/>
+<use href="#badge" fill="url(#ice)" stroke="#e1f7ff" stroke-width="2"/>
+<use href="#badge" transform="scale(.88)" fill="url(#shield)" stroke="#427be2" stroke-width="1.5"/>
+<use href="#badge" transform="scale(.77)" fill="none" stroke="#a2deff" stroke-width="1.4" opacity=".7"/>
+<path d="M-32 2L-10 24L34-20" stroke="#fff" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</g>
+<g transform="translate(64 135)" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif">
+<rect y="-11" width="23" height="4" rx="2" fill="#69bfff"/>
+<text x="36" y="-3" font-size="17" font-weight="600" letter-spacing="3.6" fill="#a3d6ff">PERSONAL EDITION</text>
+<text x="-4" y="95" font-size="96" font-weight="800" letter-spacing="-4" fill="#fff">ALLWAF</text>
+<text y="145" font-weight="500" font-size="29" fill="#cee3ff">Self-hosted CDN + WAF</text>
+<g transform="translate(0 184)" fill="#85bbff"><circle cx="5" cy="5" r="5"/><path d="M11 5H124" stroke="#73abff"/><circle cx="130" cy="5" r="5"/><path d="M136 5H249" stroke="#73abff"/><circle cx="255" cy="5" r="5"/></g>
+</g></svg>
